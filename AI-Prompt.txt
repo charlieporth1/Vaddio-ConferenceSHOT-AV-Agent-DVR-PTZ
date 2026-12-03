@@ -1,0 +1,13 @@
+Can you create a way for my agent dvr instance to control the movements of the vaddio camera?
+The vaddio cameras username is and password should be enterend into the script if need be
+The camera model is a ConfernfnceShot AV
+You can reach the camera at vaddio-conferenceshot-av-d8-80-39-a9-68-08.lan
+The agent dvr web i/f is at http://desktop-ru7renf.local.tld:8090/#Live
+The agent dvr host is at desktop-ru7renf.local.tld and you can ssh into it
+Prompt me for any creds you need
+I would like a copy of the files in this dir and for you to deploy them on the agent dvr instance.
+
+
+
+agy   --dangerously-skip-permissions
+agy --conversation=243072ad-c5d9-43ef-9c7b-1be1250db2b6

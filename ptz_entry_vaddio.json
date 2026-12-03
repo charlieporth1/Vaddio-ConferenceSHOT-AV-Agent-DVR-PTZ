@@ -1,0 +1,95 @@
+{
+  "id": "275",
+  "Makes": [
+    {
+      "Name": "Vaddio",
+      "Model": "ConferenceSHOT AV"
+    }
+  ],
+  "CommandURL": "/ptz",
+  "port": "8765",
+  "Commands": {
+    "Center": "action=home",
+    "Left": "action=left",
+    "LeftUp": "action=left_up",
+    "Right": "action=right",
+    "RightUp": "action=right_up",
+    "Up": "action=up",
+    "Down": "action=down",
+    "LeftDown": "action=left_down",
+    "RightDown": "action=right_down",
+    "Stop": "action=stop",
+    "ZoomIn": "action=zoom_in",
+    "ZoomOut": "action=zoom_out"
+  },
+  "ExtendedCommands": [
+    {
+      "Name": "Home",
+      "#text": "action=home"
+    },
+    {
+      "Name": "Stop",
+      "#text": "action=stop"
+    },
+    {
+      "Name": "Go Preset 1",
+      "#text": "action=preset_recall&preset=1"
+    },
+    {
+      "Name": "Set Preset 1",
+      "#text": "action=preset_store&preset=1"
+    },
+    {
+      "Name": "Go Preset 2",
+      "#text": "action=preset_recall&preset=2"
+    },
+    {
+      "Name": "Set Preset 2",
+      "#text": "action=preset_store&preset=2"
+    },
+    {
+      "Name": "Go Preset 3",
+      "#text": "action=preset_recall&preset=3"
+    },
+    {
+      "Name": "Set Preset 3",
+      "#text": "action=preset_store&preset=3"
+    },
+    {
+      "Name": "Go Preset 4",
+      "#text": "action=preset_recall&preset=4"
+    },
+    {
+      "Name": "Set Preset 4",
+      "#text": "action=preset_store&preset=4"
+    },
+    {
+      "Name": "Go Preset 5",
+      "#text": "action=preset_recall&preset=5"
+    },
+    {
+      "Name": "Set Preset 5",
+      "#text": "action=preset_store&preset=5"
+    },
+    {
+      "Name": "Go Preset 6",
+      "#text": "action=preset_recall&preset=6"
+    },
+    {
+      "Name": "Set Preset 6",
+      "#text": "action=preset_store&preset=6"
+    },
+    {
+      "Name": "Standby On",
+      "#text": "action=standby_on"
+    },
+    {
+      "Name": "Standby Off",
+      "#text": "action=standby_off"
+    },
+    {
+      "Name": "Recalibrate Motors",
+      "#text": "action=recalibrate"
+    }
+  ]
+}
